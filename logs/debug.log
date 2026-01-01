@@ -1,0 +1,100 @@
+[13:07:37] [main/INFO] (ViaProxy) Initializing ViaProxy CLI v3.2.0 (git-ViaProxy-3.2.0:71ff0cc) (Injected using Launcher Agent)...
+[13:07:37] [main/INFO] (ViaProxy) Using java version: Java HotSpot(TM) 64-Bit Server VM 21.0.2 (Oracle Corporation) on Windows 11
+[13:07:37] [main/INFO] (ViaProxy) Available memory (bytes): 8493465600
+[13:07:37] [main/INFO] (ViaProxy) Working directory: D:\zibian\via
+[13:07:37] [main/DEBUG] (io.netty.util.internal.logging.InternalLoggerFactory) Using SLF4J as the default logging framework
+[13:07:37] [main/DEBUG] (io.netty.util.ResourceLeakDetector) -Dio.netty.leakDetection.level: simple
+[13:07:37] [main/DEBUG] (io.netty.util.ResourceLeakDetector) -Dio.netty.leakDetection.targetRecords: 4
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) -Dio.netty.noUnsafe: false
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) Java version: 21
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) sun.misc.Unsafe.theUnsafe: available
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) sun.misc.Unsafe.copyMemory: available
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) sun.misc.Unsafe.storeFence: available
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) java.nio.Buffer.address: available
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) direct buffer constructor: unavailable
+java.lang.UnsupportedOperationException: Reflective setAccessible(true) disabled
+	at io.netty.util.internal.ReflectionUtil.trySetAccessible(ReflectionUtil.java:31) ~[ViaProxy-3.2.0.jar:?]
+	at io.netty.util.internal.PlatformDependent0$5.run(PlatformDependent0.java:293) ~[ViaProxy-3.2.0.jar:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:319) ~[?:?]
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:286) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:331) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:86) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) [ViaProxy-3.2.0.jar:?]
+	at net.raphimc.netminecraft.constants.MCPipeline.<clinit>(MCPipeline.java:42) [ViaProxy-3.2.0.jar:?]
+	at net.raphimc.viaproxy.ViaProxy.loadNetty(ViaProxy.java:235) [ViaProxy-3.2.0.jar:?]
+	at net.raphimc.viaproxy.ViaProxy.injectedMain(ViaProxy.java:154) [ViaProxy-3.2.0.jar:?]
+	at net.raphimc.viaproxy.ViaProxy.main(ViaProxy.java:91) [ViaProxy-3.2.0.jar:?]
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) java.nio.Bits.unaligned: available, true
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable
+java.lang.IllegalAccessException: class io.netty.util.internal.PlatformDependent0$7 cannot access class jdk.internal.misc.Unsafe (in module java.base) because module java.base does not export jdk.internal.misc to unnamed module @130d63be
+	at java.base/jdk.internal.reflect.Reflection.newIllegalAccessException(Reflection.java:394) ~[?:?]
+	at java.base/java.lang.reflect.AccessibleObject.checkAccess(AccessibleObject.java:714) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:571) ~[?:?]
+	at io.netty.util.internal.PlatformDependent0$7.run(PlatformDependent0.java:429) ~[ViaProxy-3.2.0.jar:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:319) ~[?:?]
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:420) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:331) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:86) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.ConstantPool.<init>(ConstantPool.java:34) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.AttributeKey$1.<init>(AttributeKey.java:27) [ViaProxy-3.2.0.jar:?]
+	at io.netty.util.AttributeKey.<clinit>(AttributeKey.java:27) [ViaProxy-3.2.0.jar:?]
+	at net.raphimc.netminecraft.constants.MCPipeline.<clinit>(MCPipeline.java:42) [ViaProxy-3.2.0.jar:?]
+	at net.raphimc.viaproxy.ViaProxy.loadNetty(ViaProxy.java:235) [ViaProxy-3.2.0.jar:?]
+	at net.raphimc.viaproxy.ViaProxy.injectedMain(ViaProxy.java:154) [ViaProxy-3.2.0.jar:?]
+	at net.raphimc.viaproxy.ViaProxy.main(ViaProxy.java:91) [ViaProxy-3.2.0.jar:?]
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent0) java.nio.DirectByteBuffer.<init>(long, {int,long}): unavailable
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent) sun.misc.Unsafe: available
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent) -Dio.netty.tmpdir: C:\Users\28680\AppData\Local\Temp (java.io.tmpdir)
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent) -Dio.netty.bitMode: 64 (sun.arch.data.model)
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent) Platform: Windows
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent) -Dio.netty.maxDirectMemory: -1 bytes
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent) -Dio.netty.uninitializedArrayAllocationThreshold: -1
+[13:07:37] [main/DEBUG] (io.netty.util.internal.CleanerJava9) java.nio.ByteBuffer.cleaner(): available
+[13:07:37] [main/DEBUG] (io.netty.util.internal.PlatformDependent) -Dio.netty.noPreferDirect: false
+[13:07:37] [main/DEBUG] (io.netty.util.concurrent.GlobalEventExecutor) -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+[13:07:37] [main/DEBUG] (io.netty.util.internal.InternalThreadLocalMap) -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+[13:07:37] [main/DEBUG] (io.netty.util.internal.InternalThreadLocalMap) -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+[13:07:38] [Via-Mappingloader-0/INFO] (ViaVersion) Loading block connection mappings ...
+[13:07:38] [main/INFO] (ViaBackwards) Loading translations...
+[13:07:38] [main/INFO] (ViaBackwards) Registering protocols...
+[13:07:39] [main/DEBUG] (io.netty.channel.MultithreadEventLoopGroup) -Dio.netty.eventLoopThreads: 40
+[13:07:39] [main/DEBUG] (io.netty.channel.nio.NioEventLoop) -Dio.netty.noKeySetOptimization: false
+[13:07:39] [main/DEBUG] (io.netty.channel.nio.NioEventLoop) -Dio.netty.selectorAutoRebuildThreshold: 512
+[13:07:39] [main/DEBUG] (io.netty.util.internal.PlatformDependent) org.jctools-core.MpscChunkedArrayQueue: available
+[13:07:39] [main/DEBUG] (io.netty.channel.DefaultChannelId) -Dio.netty.processId: 27252 (auto-detected)
+[13:07:39] [main/DEBUG] (io.netty.util.NetUtil) -Djava.net.preferIPv4Stack: false
+[13:07:39] [main/DEBUG] (io.netty.util.NetUtil) -Djava.net.preferIPv6Addresses: false
+[13:07:39] [main/DEBUG] (io.netty.util.NetUtilInitializations) Loopback interface: loopback_0 (Software Loopback Interface 1, 0:0:0:0:0:0:0:1)
+[13:07:39] [main/DEBUG] (io.netty.util.NetUtil) Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+[13:07:39] [main/DEBUG] (io.netty.channel.DefaultChannelId) -Dio.netty.machineId: 00:00:00:00:00:00:00:e0 (auto-detected)
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.numHeapArenas: 40
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.numDirectArenas: 40
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.pageSize: 8192
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.maxOrder: 9
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.chunkSize: 4194304
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.smallCacheSize: 256
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.normalCacheSize: 64
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.cacheTrimInterval: 8192
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.useCacheForAllThreads: false
+[13:07:39] [main/DEBUG] (io.netty.buffer.PooledByteBufAllocator) -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+[13:07:39] [main/DEBUG] (io.netty.buffer.ByteBufUtil) -Dio.netty.allocator.type: pooled
+[13:07:39] [main/DEBUG] (io.netty.buffer.ByteBufUtil) -Dio.netty.threadLocalDirectBufferSize: 0
+[13:07:39] [main/DEBUG] (io.netty.buffer.ByteBufUtil) -Dio.netty.maxThreadLocalCharBufferSize: 16384
+[13:07:39] [main/DEBUG] (io.netty.bootstrap.ChannelInitializerExtensions) -Dio.netty.bootstrap.extensions: null
+[13:07:39] [main/INFO] (ViaBedrock) Started resource pack HTTP server on http://127.0.0.1:52380/
+[13:07:39] [main/INFO] (ViaVersion) ViaVersion detected lowest supported version by the proxy: 1.7.2-1.7.5 (4)
+[13:07:39] [main/INFO] (ViaVersion) Highest supported version by the proxy: 24w07a (766)
+[13:07:39] [main/INFO] (ViaProxy) Loaded plugin 'ViaProxyEagUtils' by ayunami2000 (v1.0)
+[13:07:39] [main/INFO] (ViaProxy) Enabled plugin 'ViaProxyEagUtils'
+[13:07:40] [main/INFO] (ViaProxy) ViaProxy started successfully!
+[13:07:40] [main/INFO] (ViaProxy) Starting proxy server
+[13:07:40] [main/INFO] (ViaProxy) Binding proxy server to 127.0.0.1:12345
+[13:07:41] [Via-Mappingloader-11/DEBUG] (io.netty.buffer.AbstractByteBuf) -Dio.netty.buffer.checkAccessible: true
+[13:07:41] [Via-Mappingloader-11/DEBUG] (io.netty.buffer.AbstractByteBuf) -Dio.netty.buffer.checkBounds: true
+[13:07:41] [Via-Mappingloader-11/DEBUG] (io.netty.util.ResourceLeakDetectorFactory) Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@447def80
+[13:07:41] [ForkJoinPool.commonPool-worker-1/WARN] (ViaProxy) You are running an outdated version of ViaProxy! Latest version: 3.4.7
+[13:07:42] [Via Async Scheduler 0/INFO] (ViaVersion) Finished mapping loading, shutting down loader executor!

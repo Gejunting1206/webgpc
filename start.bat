@@ -1,0 +1,1 @@
+java -jar ViaProxy-3.2.0.jar --bind_ip=127.0.0.1:12345 -v 1.19.4 --target_ip play.geopolycraft.top:25565
